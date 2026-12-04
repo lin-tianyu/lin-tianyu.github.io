@@ -1,31 +1,60 @@
 type = "card"
 title = "Experience"
-description = "My Research experience, including internships and research assistantships."
+description = "My research experience, including open-source contributions, internships, and research assistantships."
+
+[[items]]
+title = "PyHealth (Open-Source PyTorch Library)"
+subtitle = "Active Top-10 Contributor, UIUC SunLab"
+date = "2026.08 - Present"
+content = "Advised by Professor Jimeng Sun at the University of Illinois Urbana-Champaign."
+highlights = [
+  "Developing an autoimprove module exploring Recursive Self-Improvement (RSI) via agentic workflows for autonomous iterative optimization and verification.",
+  "Extended core library support for medical imaging modalities, contributing modular data pipelines and vision components."
+]
+link = "https://github.com/sunlabuiuc/PyHealth"
+linkLabel = "GitHub · 1.7k+ Stars"
+tags = ["Open Source", "PyTorch", "Agentic AI", "Medical Imaging"]
+logos = [
+  { src = "/logos/pyhealth.png", alt = "PyHealth", href = "https://github.com/sunlabuiuc/PyHealth", width = 135, height = 101 },
+  { src = "/logos/uiuc-block-i.svg", alt = "University of Illinois Urbana-Champaign", href = "https://www.sunlab.org/", width = 44, height = 64 },
+]
 
 [[items]]
 title = "Harvard Medical School and Massachusetts General Hospital"
-subtitle = "Research Assistant"
+subtitle = "Doctoral Student (2026.08 - Present) & Research Assistant (2025.07 - 2026.03)"
 date = "2025.07 - Present"
-content = "Supervised by Professor Xiang Li and Professor Quanzheng Li"
+content = "Ph.D. co-supervisor: Professor Quanzheng Li (previously Research Assistant with Professor Xiang Li and Professor Quanzheng Li)."
+highlights = [
+  "Developing multimodal foundation models and controllable diffusion synthesis for structural consistency.",
+  "Architected multi-agent workflows for a human-in-the-loop annotation platform, decoupling planning, tool execution, and verification.",
+  "Co-authored RadFabric (npj Digital Medicine 2026), an MCP-based multimodal reasoning system."
+]
 logos = [
   { src = "/logos/harvard-medical-school-color.png", alt = "Harvard Medical School", href = "https://hms.harvard.edu/", width = 200, height = 56 },
   { src = "/logos/mgh.png", alt = "Massachusetts General Hospital", href = "https://www.massgeneral.org/", width = 220, height = 27 },
 ]
 
 [[items]]
-title = "UII America, Inc."
+title = "United Imaging Intelligence (UII America, Inc.)"
 subtitle = "Research Intern"
 date = "2025.07 - 2025.11"
-content = "Supervised by Dr. Shanhui Sun"
+content = "Mentor: Dr. Shanhui Sun"
+highlights = [
+  "Designed a training-free Plan-and-Act agentic framework decoupling guideline planning, tool execution, and report synthesis."
+]
 logos = [
   { src = "/logos/uii.jpeg", alt = "United Imaging Intelligence", href = "https://www.uii-ai.com/", width = 160, height = 58 },
 ]
 
 [[items]]
 title = "Computational Cognition, Vision, and Learning Lab (CCVL)"
-subtitle = "Research Assistant, Johns Hopkins University"
+subtitle = "Research Intern, Johns Hopkins University"
 date = "2024.09 - 2025.07"
-content = "Supervised by Professor Alan L. Yuille and Professor Zongwei Zhou"
+content = "Mentors: Professor Alan L. Yuille and Professor Zongwei Zhou"
+highlights = [
+  "First-authored CARE (NeurIPS 2025), pairing anatomy-aware evaluation with diffusion enhancement; built a public benchmark supporting 9 reconstruction methods (analytical/iterative, NeRF, and 3D Gaussian Splatting).",
+  "Co-authored PanTS (NeurIPS 2025 D&B; 36,390 3D volumes, >993K structures) and Learning Segmentation from Radiology Reports (MICCAI 2025 Best Paper Runner-up, top 2/1,027)."
+]
 logos = [
   { src = "/logos/johns-hopkins.svg", alt = "Johns Hopkins University", href = "https://www.jhu.edu/", width = 220, height = 51 },
   { src = "/logos/ccvl.png", alt = "CCVL", href = "https://ccvl.jhu.edu/", width = 85, height = 41 },

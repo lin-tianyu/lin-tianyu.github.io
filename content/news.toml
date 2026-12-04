@@ -1,6 +1,26 @@
 [[news]]
+date = "2026-11"
+content = "Recognized as a Top Reviewer for NeurIPS 2026!"
+
+[[news]]
+date = "2026-08"
+content = "Started my Ph.D. in Computer Science at UIUC (co-advised by Prof. Jimeng Sun and Prof. Quanzheng Li) and joined UIUC SunLab as an active contributor to PyHealth!"
+
+[[news]]
+date = "2026-07"
+content = "RadFabric (Interpretable agentic AI system with localized reasoning for radiology) has been published in npj Digital Medicine!"
+
+[[news]]
+date = "2026-06"
+content = "TextoMorph has been published in IEEE TMI, and our GenEyePose abstract has been accepted at Bárány Society 2026!"
+
+[[news]]
+date = "2025-11"
+content = "Gave an invited talk on CARE (NeurIPS 2025) at JHU's CCVL Lab."
+
+[[news]]
 date = "2025-09"
-content = "Two papers have been accepted by NeurIPS 2025! Three abstracts have been selected as RSNA 2025 Oral!"
+content = "Two papers have been accepted by NeurIPS 2025, three abstracts selected as RSNA 2025 Oral, and Learning Segmentation from Radiology Reports won MICCAI 2025 Best Paper Award Runner-up (top 2/1,027)!"
 
 [[news]]
 date = "2025-06"

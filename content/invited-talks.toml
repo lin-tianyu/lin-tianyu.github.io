@@ -3,7 +3,7 @@ title = "Invited Talks"
 description = "Invited talks I have given."
 
 [[items]]
-title = "Are Pixel-wise Metrics Reliable for CT Reconstruction?"
-subtitle = "JHU's CCVL lab internal talk"
+title = "Are Pixel-Wise Metrics Reliable for Sparse-View CT Reconstruction?"
+subtitle = "Computational Cognition, Vision, and Learning Lab, Johns Hopkins University"
 date = "2025.11"
-content = "Invited talk at JHU's CCVL lab about the NeurIPS 2025 paper."
+content = "Presented NeurIPS 2025 work on structure-aware reconstruction evaluation and diffusion enhancement, covering benchmark design across NeRF/3DGS pipelines and future directions."

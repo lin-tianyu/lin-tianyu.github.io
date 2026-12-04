@@ -6,3 +6,5 @@
 - JHU reference: https://brand.jhu.edu/visual-identity/primary-logo/
 
 - `harvard-medical-school-color.png`: https://identityguide.hms.harvard.edu/sites/default/files/assets/logo_page/framed_hms_logo.png (official color version).
+- `pyhealth.png`: https://pyhealth.readthedocs.io/en/latest/_static/PyHealth2Logo.png (official PyHealth 2.0 logo).
+- `uiuc-block-i.svg`: https://cdn.brand.illinois.edu/logos/block-i.svg (official UIUC Block I mark).

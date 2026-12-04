@@ -19,8 +19,10 @@ export interface CardItem {
     subtitle?: string;
     date?: string;
     content?: string;
+    highlights?: string[];
     tags?: string[];
     link?: string;
+    linkLabel?: string;
     image?: string;
     logos?: Array<{
         src: string;

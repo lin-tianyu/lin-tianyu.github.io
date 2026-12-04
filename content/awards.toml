@@ -3,10 +3,10 @@ title = "Awards"
 description = "Honors and awards I have received."
 
 [[items]]
-title = "MICCAI Best Paper Award Runner-up"
+title = "MICCAI 2025 Best Paper Award Runner-up"
 subtitle = "MICCAI 2025"
 date = "2025.09"
-content = "(Top 2 in 1,027 papers)"
+content = "Co-author of Learning Segmentation from Radiology Reports (top 2 out of 1,027 submissions)."
 
 [[items]]
 title = "Outstanding Undergraduate Thesis Award"

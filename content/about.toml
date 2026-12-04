@@ -3,9 +3,10 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Medical Image Analysis",
-  "Agentic AI",
-  "AI for Healthcare"
+  "Generative Vision Models",
+  "Multimodal Foundation Models",
+  "Agentic AI Systems",
+  "Medical Imaging"
 ]
 
 [[sections]]

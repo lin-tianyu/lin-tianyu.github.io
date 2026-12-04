@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import { ExternalLink } from 'lucide-react';
 import { CardPageConfig } from '@/types/page';
 
 export default function CardPage({ config, embedded = false }: { config: CardPageConfig; embedded?: boolean }) {
@@ -47,9 +48,27 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                                         {item.content}
                                     </p>
                                 )}
-                                {item.tags && (
-                                    <div className="flex flex-wrap gap-2 mt-4">
-                                        {item.tags.map(tag => (
+                                {item.highlights && item.highlights.length > 0 && (
+                                    <ul className={`list-disc pl-5 mt-2.5 space-y-1.5 ${embedded ? "text-sm" : "text-sm"} text-neutral-600 dark:text-neutral-500 leading-relaxed`}>
+                                        {item.highlights.map((highlight, idx) => (
+                                            <li key={idx}>{highlight}</li>
+                                        ))}
+                                    </ul>
+                                )}
+                                {(item.link || (item.tags && item.tags.length > 0)) && (
+                                    <div className="flex flex-wrap items-center gap-2 mt-4">
+                                        {item.link && (
+                                            <a
+                                                href={item.link}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center gap-1.5 text-xs font-medium text-accent bg-accent/10 hover:bg-accent/15 px-2.5 py-1 rounded border border-accent/20 transition-colors"
+                                            >
+                                                <span>{item.linkLabel || 'Link'}</span>
+                                                <ExternalLink className="w-3 h-3" />
+                                            </a>
+                                        )}
+                                        {item.tags && item.tags.map(tag => (
                                             <span key={tag} className="text-xs text-neutral-500 bg-neutral-50 dark:bg-neutral-800/50 px-2 py-1 rounded border border-neutral-100 dark:border-neutral-800">
                                                 {tag}
                                             </span>
